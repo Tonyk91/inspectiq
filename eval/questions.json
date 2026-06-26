@@ -1,0 +1,12 @@
+[
+  {"q": "Vilka akuta anmärkningar finns i besiktningen?", "source": "besiktningsprotokoll.pdf", "page": 2},
+  {"q": "Vad är bedömd kostnad för att byta samtliga fönster?", "source": "besiktningsprotokoll.pdf", "page": 1},
+  {"q": "Vilket år är fastigheten byggd?", "source": "besiktningsprotokoll.pdf", "page": 1},
+  {"q": "Vad är fel med branddörren till soprummet?", "source": "besiktningsprotokoll.pdf", "page": 2},
+  {"q": "Vem utförde besiktningen?", "source": "besiktningsprotokoll.pdf", "page": 1},
+  {"q": "Vad noterades om hängrännan?", "source": "besiktningsprotokoll.pdf", "page": 1},
+  {"q": "Vad är den totala bedömda åtgärdskostnaden?", "source": "besiktningsprotokoll.pdf", "page": 2},
+  {"q": "Vilket företag har skickat fakturan?", "source": "faktura.pdf", "page": 1},
+  {"q": "Vad är fakturans förfallodatum?", "source": "faktura.pdf", "page": 1},
+  {"q": "Vad är fakturans totalbelopp att betala?", "source": "faktura.pdf", "page": 1}
+]

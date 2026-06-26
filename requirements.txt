@@ -1,0 +1,13 @@
+# Core
+pdfplumber==0.11.10
+qdrant-client==1.18.0
+sentence-transformers==5.6.0
+anthropic==0.112.0
+
+# Sample-document generation (gen_samples.py)
+fpdf2==2.8.7
+
+# Pulled in transitively, pinned for reproducibility
+torch==2.11.0
+transformers==5.12.1
+numpy==2.5.0
